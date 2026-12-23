@@ -1,4 +1,4 @@
-name: Generate Contribution Snake
+name: Generate Snakes & Ladders Board
 
 on:
   schedule:
@@ -17,18 +17,22 @@ jobs:
     timeout-minutes: 5
 
     steps:
-      - name: Generate github-contribution-grid-snake.svg
-        uses: Platane/snk/svg-only@v3
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
         with:
-          github_user_name: ${{ github.repository_owner }}
-          outputs: |
-            dist/github-contribution-grid-snake.svg
-            dist/github-contribution-grid-snake-dark.svg?palette=github-dark
+          python-version: "3.12"
+
+      - name: Generate Snakes & Ladders SVGs
+        run: python3 scripts/generate_snakes_and_ladders.py --user "${{ github.repository_owner }}" --out-dir dist
 
       - name: Push SVG files to output branch
         uses: crazy-max/ghaction-github-pages@v3.1.0
         with:
           target_branch: output
           build_dir: dist
+          keep_history: false
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}

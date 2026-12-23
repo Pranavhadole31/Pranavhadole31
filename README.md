@@ -84,13 +84,13 @@
 
 ---
 
-## 🐍 Contribution Snake
+## 🎲 Snakes & Ladders — Contribution Quest
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Pranavhadole31/Pranavhadole31/output/github-contribution-grid-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Pranavhadole31/Pranavhadole31/output/github-contribution-grid-snake.svg" />
-    <img alt="GitHub contribution grid snake animation" src="https://raw.githubusercontent.com/Pranavhadole31/Pranavhadole31/output/github-contribution-grid-snake.svg" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Pranavhadole31/Pranavhadole31/output/snakes-and-ladders-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Pranavhadole31/Pranavhadole31/output/snakes-and-ladders-light.svg" />
+    <img alt="Animated Snakes and Ladders GitHub Contribution Board" src="https://raw.githubusercontent.com/Pranavhadole31/Pranavhadole31/output/snakes-and-ladders-light.svg" />
   </picture>
 </p>
 
